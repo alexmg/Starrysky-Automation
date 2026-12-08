@@ -3323,5 +3323,10 @@
     "Id": 220546758,
     "Name": "kubernetes-sigs/headlamp",
     "Timestamp": "2026-12-07T15:12:46.6374318+00:00"
+  },
+  {
+    "Id": 336871255,
+    "Name": "ardalis/pluralsight-ddd-fundamentals",
+    "Timestamp": "2026-12-08T15:12:05.6290181+00:00"
   }
 ]
