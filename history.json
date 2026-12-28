@@ -3418,5 +3418,10 @@
     "Id": 144782026,
     "Name": "microsoft/fluent-xaml-theme-editor",
     "Timestamp": "2026-12-27T15:09:21.6000014+00:00"
+  },
+  {
+    "Id": 40684033,
+    "Name": "getsops/sops",
+    "Timestamp": "2026-12-28T15:11:15.0123004+00:00"
   }
 ]
